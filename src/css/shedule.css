@@ -1,0 +1,141 @@
+.section-shedule {
+  padding: 22px 0;
+}
+
+.section-shedule-table-wrapper {
+  border-radius: 8px;
+  border: 1px solid;
+  border-color: rgb(29, 44, 56);
+}
+
+.section-shedule-title {
+  padding-left: 10px;
+  height: 34px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid;
+  border-color: rgb(29, 44, 56);
+  background-color: rgba(48, 71, 90, 0.308);
+}
+
+.section-shedule-table tbody tr:last-child td {
+  border-bottom: none; /* прибирає лінію нижнього рядка */
+}
+
+.section-shedule-table td:last-child {
+  text-align: center;
+  height: 34px;
+  padding: 0;
+}
+
+.section-shedule-table-button {
+  width: 80px;
+  height: 26px;
+  background-color: rgb(214, 16, 59);
+  font-size: 8px;
+  border-radius: 8px;
+  color: aliceblue;
+
+  transition: box-shadow 0.3s;
+}
+
+th {
+  height: 34px;
+  text-align: start;
+  padding-left: 10px;
+  border-bottom: 1px solid;
+  border-color: rgb(29, 44, 56);
+  background-color: rgba(48, 71, 90, 0.308);
+  font-size: 11px;
+  font-weight: 200;
+}
+
+td {
+  padding-left: 10px;
+  border-bottom: 1px solid;
+  border-color: rgb(29, 44, 56);
+  background-color: rgba(33, 51, 63, 0.226);
+  font-size: 10px;
+  font-weight: 200;
+}
+
+.section-shedule-table-button:hover {
+  box-shadow: 0 0px 12px rgb(255, 17, 37);
+}
+
+@media screen and (min-width: 768px) {
+  .section-shedule-table {
+    table-layout: fixed;
+    width: 100%;
+  }
+  .section-shedule {
+    padding: 44px 0;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .section-shedule-table-wrapper {
+    border-radius: 8px;
+    border: 1px solid;
+    border-color: rgb(29, 44, 56);
+  }
+
+  .section-shedule-title {
+    text-align: left;
+
+    height: 34px;
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  th {
+    height: 34px;
+    text-align: start;
+    padding-left: 10px;
+    border-bottom: 1px solid;
+    border-color: rgb(29, 44, 56);
+    background-color: rgba(48, 71, 90, 0.308);
+    font-size: 12px;
+    font-weight: 200;
+  }
+
+  tr {
+    max-height: 34px;
+  }
+
+  td {
+    padding-left: 10px;
+
+    font-size: 12px;
+    font-weight: 200;
+  }
+
+  .col-first {
+    width: 30%;
+  }
+
+  .col-sec {
+    width: 20%;
+  }
+  .col-thr {
+    width: 20%;
+  }
+  .col-four {
+    width: 30%;
+    display: flex;
+    padding: 0;
+  }
+
+  .section-shedule-table-button {
+    width: 110px;
+
+    font-size: 12px;
+    border-radius: 8px;
+  }
+
+  .section-shedule-table-button:hover {
+    box-shadow: 0 0px 12px rgb(255, 17, 37);
+  }
+}

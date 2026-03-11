@@ -1,0 +1,50 @@
+.section-hero {
+  height: 400px;
+  background-image:
+    linear-gradient(rgba(46, 52, 61, 0.959), rgba(42, 38, 46, 0.473)),
+    url("../img/hero-orig.jpg");
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.hero-title {
+  margin-bottom: 16px;
+  font-size: 24px;
+}
+
+.hero-text {
+  margin-bottom: 16px;
+  font-size: 12px;
+}
+
+.hero-button {
+  width: 174px;
+  height: 36px;
+  border-radius: 8px;
+  background-color: rgb(255, 238, 0);
+  box-shadow: 0 0 6px rgb(255, 172, 17);
+  transition: box-shadow 0.3s;
+}
+
+.hero-button:hover {
+  box-shadow: 0 0px 12px rgb(255, 172, 17);
+}
+
+@media screen and (min-width: 1440px) {
+  .section-hero {
+  }
+
+  .hero-title {
+    margin-bottom: 24px;
+    font-size: 32px;
+  }
+
+  .hero-text {
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+}
